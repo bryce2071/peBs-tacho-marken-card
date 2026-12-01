@@ -23,7 +23,7 @@
  *   Striche können mit „gestrichelt: true“ gestrichelt werden.
  * Alle Einstellungen gehen auch im Bearbeiten-Dialog der Karte (seit 1.3.0).
  *
- * Quelle: https://github.com/bryce2071/tacho-marken-card (MIT-Lizenz)
+ * Quelle: https://github.com/bryce2071/peBs-tacho-marken-card (MIT-Lizenz)
  */
 const TMK_VERSION = "1.3.0";
 

@@ -11,9 +11,9 @@ further values of the same unit, e.g. a forecast. German user interface.*
 ## Installation
 
 1. **Einstellungen → Marketplace → Über Link hinzufügen** und
-   `https://github.com/bryce2071/peBs-tacho-marken-card` eintragen (Typ *Dashboard*), dann **Tacho mit Marken**
+   `https://github.com/bryce2071/peBs-tacho-marken-card` eintragen (Typ *Dashboard*), dann **peBs Tacho mit Marken**
    herunterladen. Die Ressource trägt der Marketplace selbst ein.
-2. Browser bzw. App einmal neu laden. Danach steht „Tacho mit Marken“ in der Kartenauswahl.
+2. Browser bzw. App einmal neu laden. Danach steht „peBs Tacho mit Marken“ in der Kartenauswahl.
 
 ## Beispiel
 

@@ -702,7 +702,7 @@ if (typeof HTMLElement !== "undefined" && typeof customElements !== "undefined" 
   window.customCards = window.customCards || [];
   window.customCards.push({
     type: "tacho-marken-card",
-    name: "Tacho mit Marken",
+    name: "peBs Tacho mit Marken",
     description: "Tacho wie die Gauge-Karte, mit Markierungsstrichen für weitere Werte (z. B. Prognose).",
     preview: false,
   });

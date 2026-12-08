@@ -77,6 +77,10 @@ Alles lässt sich auch im Bearbeiten-Dialog einstellen:
 
 Beim Hinzufügen schlägt die Kartenauswahl einen Sensor mit Zahlenwert vor.
 
+## Markieren und kopieren
+
+Texte und Zahlen lassen sich markieren – am Handy lange antippen, am Rechner mit der Maus ziehen oder doppelt klicken – und dann wie gewohnt kopieren. Home Assistant sperrt das im Dashboard sonst. Solange etwas markiert ist, aktualisiert sich die Karte nicht, damit die Markierung bleibt; danach holt sie es nach. Antippen öffnet wie bisher die Details – nur nicht am Ende einer Markierung.
+
 ## Hinweise
 
 - Tipp auf die Karte öffnet die Details der Entität.

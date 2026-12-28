@@ -23,9 +23,9 @@
  *   Striche können mit „gestrichelt: true“ gestrichelt werden.
  * Alle Einstellungen gehen auch im Bearbeiten-Dialog der Karte (seit 1.3.0).
  *
- * Quelle: https://github.com/bryce2071/peBs-tacho-marken-card (MIT-Lizenz)
+ * Quelle: https://github.com/bryce2071/peBs-ha-tacho-marken-card (MIT-Lizenz)
  */
-const TMK_VERSION = "1.5.2";
+const TMK_VERSION = "1.5.3";
 
 const R = 40; // Radius der Bogenmitte
 const B = 15; // Bogenbreite
